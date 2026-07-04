@@ -1,0 +1,6 @@
+mobile_app/node_modules/
+mobile_app/.expo/
+ai_model/venv/
+ai_model/__pycache__/
+.DS_Store
+*.pyc
